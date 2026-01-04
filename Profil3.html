@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Yoshi</title>
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Segoe UI', sans-serif; 
+        }
+
+        body { 
+            background-color: #f0faff; 
+            color: #333; 
+        }
+
+        nav { 
+            background: skyblue; 
+            padding: 15px 10%; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+        }
+
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+
+        .container { 
+            max-width: 800px; 
+            margin: 30px auto; 
+            padding: 20px; 
+        }
+
+        .profile-card { 
+            background: white; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: 0 8px 25px rgba(135,206,235,0.3); 
+            text-align: center;
+            padding-bottom: 30px;
+        }
+
+        .header-bg { 
+            background: skyblue; 
+            height: 120px; 
+            margin-bottom: 80px; 
+        }
+
+        .profile-img { 
+            width: 160px; 
+            height: 160px; 
+            border-radius: 50%; 
+            border: 6px solid white; 
+            background: #eee;
+            margin: -160px auto 20px;
+            object-fit: cover;
+        }
+
+        h1 { 
+            color: #0077b6; 
+            margin-bottom: 5px; 
+        }
+
+        .tagline { 
+            color: skyblue; 
+            font-weight: bold; 
+            margin-bottom: 20px; 
+        }
+
+        .content { 
+            padding: 0 30px; 
+            text-align: left; 
+        }
+        
+        .info-box { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 15px; 
+            background: #f9feff; 
+            padding: 20px; 
+            border-radius: 15px;
+            border: 1px solid #e0f2f7;
+        }
+
+        .item b { 
+            color: skyblue; 
+            display: block; 
+            font-size: 0.8rem; 
+        }
+
+        h2 { 
+            font-size: 1.2rem; 
+            color: #0077b6; 
+            margin: 25px 0 15px; 
+            border-left: 4px solid skyblue; 
+            padding-left: 10px; 
+        }
+
+        ul { list-style: none; }
+        ul li { margin-bottom: 10px; padding-left: 20px; position: relative; }
+        ul li::before { content: "💎"; position: absolute; left: 0; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#">💎 TREASURE</a>
+    <a href="index.html">Kembali ke Home</a>
+</nav>
+
+<div class="container">
+    <div class="profile-card">
+        <div class="header-bg"></div>
+        <img src="https://i.pinimg.com/736x/a4/8d/e6/a48de67b2a7cf46c8532c91e0bbbee55.jpg" alt="Yoshi" class="profile-img">
+        
+        <h1>Kanemoto Yoshinori</h1>
+        <p class="tagline"> • Rapper • </p>
+
+        <div class="content">
+            <div class="info-box">
+                <div class="item"><b>Nama Lengkap</b> Kanemoto Yoshinori (金本 芳典)</div>
+                <div class="item"><b>Tanggal Lahir</b> 15 Mei 2000</div>
+                <div class="item"><b>Zodiak</b> Taurus</div>
+                <div class="item"><b>MBTI</b> INFP</div>
+                <div class="item"><b>Tinggi</b> 179 cm</div>
+                <div class="item"><b>Gol. Darah</b> A</div>
+            </div>
+
+            <h2>Fakta Menarik</h2>
+            <ul>
+                <li>Keturunan: Generasi ke-4 Korea-Jepang (Zainichi Korea).</li>
+                <li>Keahlian: Rap, beatbox, menulis lirik, membuat beat.</li>
+                <li>Punya nama Inggris yaitu <b>Jaden</b>.</li>
+                <li>Hobi: Main skateboard, grafiti, nonton anime.</li>
+                <li>Latar Belakang: Pemegang sabuk hitam Taekwondo.</li>
+            </ul>
+
+            <h2>Perjalanan Karier</h2>
+            <ul>
+                <li>Menjadi rapper utama dengan flow yang stabil dan menulis liriknya sendiri. </li>
+                <li>Sering terlibat dalam produksi musik grup.</li>
+                <li>Sempat masuk tim Magnum sebelum akhirnya bergabung dengan 12 member untuk debut TREASURE. </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

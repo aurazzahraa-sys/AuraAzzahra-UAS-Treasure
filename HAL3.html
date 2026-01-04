@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TREASURE - Song Gallery</title>
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+        }
+        
+        body { 
+            background-color: #b6dff3; 
+            color: #333;
+            line-height: 1.6;
+        }
+
+        nav { 
+            background: rgba(135, 206, 235, 0.95); 
+            padding: 15px 8%; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo { 
+            font-size: 1.5rem; 
+            font-weight: bold; 
+            color: white; 
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav .menu a { 
+            color: white; 
+            text-decoration: none; 
+            font-weight: 500; 
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav .menu a:hover {
+            color: #004a99;
+        }
+
+        
+         .banner { 
+            height: 90vh; 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://cdn.rri.co.id/berita/Pekanbaru/o/1733389534781-Untitled/l1e2lniylo8e0l2.png');
+            background-size: cover; 
+            background-position: center;
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            color: white; 
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .banner h1 { font-size: 3.5rem; margin-bottom: 10px; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+        .banner p { font-size: 1.2rem; margin-bottom: 30px; }
+
+        .clock-box { 
+            background: rgba(255,255,255,0.2); 
+            padding: 20px 40px; 
+            border-radius: 15px; 
+            backdrop-filter: blur(10px); 
+            border: 1px solid rgba(255,255,255,0.4); 
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+
+        .gallery-header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://www.shutterstock.com/image-illustration/textured-on-wet-white-paper-260nw-2480260135.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .container { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 0 20px; 
+        }
+
+        .category-title {
+            font-size: 1.8rem;
+            color: #0077b6;
+            margin: 40px 0 20px;
+            border-left: 5px solid skyblue;
+            padding-left: 15px;
+        }
+
+        .grid { 
+            display: grid; 
+            gap: 25px; 
+            margin-bottom: 50px; 
+        }
+
+        .grid-2 { 
+            grid-template-columns: repeat(2, 1fr); 
+        }
+
+        .grid-3 { 
+            grid-template-columns: repeat(3, 1fr); 
+        }
+
+        .card { 
+            background: white; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
+            transition: all 0.4s ease;
+            position: relative;
+        }
+        
+        .card:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15); 
+        }
+
+        .card img { width: 100%; height: 250px; object-fit: cover; transition: 0.5s; }
+        .card:hover img { transform: scale(1.1); }
+        .card-body { padding: 20px; background: white; }
+        .card-body h3 { color: #0077b6; margin-bottom: 10px; font-size: 1.3rem; }
+        .card-body p { font-size: 0.9rem; color: #666; line-height: 1.5; }
+
+        .badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: skyblue;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            z-index: 10;
+        }
+
+        footer { 
+            background: skyblue; 
+            color: white; 
+            text-align: center; 
+            padding: 40px 20px; 
+            margin-top: 50px; 
+        }
+        footer b { color: skyblue; }
+
+        @media (max-width: 900px) {
+            .grid-3 { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .grid-2, .grid-3 { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav>
+        <a href="#" class="logo">💎 TREASURE</a>
+        <div class="menu">
+            <a href="HAL1.html">Home</a>
+            <a href="HAL2.html">About Treasure</a>
+            <a href="HAL3.html">Album Treasure</a>
+            <a href="HAL4.html">Join Teume</a>
+        </div>
+    </nav>
+
+    <!-- ===== BANNER / WELCOME ===== -->
+    <header class="banner">
+        <h1>Find Your Treasure!</h1>
+        <p>Official International Fan Page for TREASURE Makers</p>
+        <div class="clock-box">
+            <h3 id="txt-greeting">Loading...</h3>
+            <h2 id="txt-time">00:00:00</h2>
+        </div>
+    </header>
+
+    <!-- ===== CONTENT ===== -->
+    <div class="container">
+        
+        <h2 class="category-title">Recent Masterpiece</h2>
+        <div class="grid grid-2">
+            <div class="card">
+                <span class="badge">DEBUT</span>
+                <img src="https://s3.cosmopolitan.co.id/yuk-kenalan-dengan-12-personil-treasure-boy-group-baru-yg_64_20200814163311ixYkm4.jpg" alt="Boy">
+                <div class="card-body">
+                    <h3>BOY</h3>
+                    <p>Lagu debut yang mengeksplorasi tema harapan dan kepercayaan diri, memberikan pesan positif tentang pertumbuhan.</p>
+                </div>
+            </div>
+            <div class="card">
+                <span class="badge">NEW</span>
+                <img src="https://akcdn.detik.net.id/visual/2025/03/10/treasure-merilis-lagu-baru-yellow-foto-xcomygentofficial-1741677491440_169.jpeg?w=700" alt="Yellow">
+                <div class="card-body">
+                    <h3>YELLOW</h3>
+                    <p>Lagu ceria dengan melodi yang menyegarkan, memberikan semangat seperti sinar matahari bagi para Teume.</p>
+                </div>
+            </div>
+            <div class="card">
+                <span class="badge">HEALING</span>
+                <img src="https://cdn.rri.co.id/berita/Bogor/o/1756777744020-Treasure_Paradise/p6o35ptbiiqamwf.jpeg" alt="Paradise">
+                <div class="card-body">
+                    <h3>PARADISE</h3>
+                    <p>Lagu ini memperlihatkan bahwa cinta memberikan kebahagiaan luar biasa, membuat kehidupan terasa sempurna seperti di surga.</p>
+                </div>
+            </div>
+            <div class="card">
+                <span class="badge">POWERFUL</span>
+                <img src="https://img.antaranews.com/cache/800x533/2022/02/17/FLoVs5raIAU-sS_1.jpg" alt="Jikjin">
+                <div class="card-body">
+                    <h3>JIKJIN</h3>
+                    <p>Memberi dorongan kuat untuk maju mengejar impian tanpa ragu, layaknya kereta cepat yang melaju lurus.</p>
+                </div>
+            </div>
+        </div> 
+
+        <h2 class="category-title">Must-Listen B-Sides</h2>
+        <div class="grid grid-3">
+            <div class="card">
+                <span class="badge">VIBE</span>
+                <img src="https://akcdn.detik.net.id/visual/2022/02/14/treasure_169.jpeg?w=300&q=90" alt="Orange">
+                <div class="card-body">
+                    <h3>ORANGE</h3>
+                    <p>Sebuah mahakarya yang ditulis oleh Asahi, menceritakan perasaan takut akan perpisahan.</p>
+                </div>
+            </div>
+            <div class="card">
+                <span class="badge">VIRAL</span>
+                <img src="https://www.dreamers.id/img_artikel/29treasure-darari-billboard-global-200-chart-debut.jpg" alt="Darari">
+                <div class="card-body">
+                    <h3>DARARI</h3>
+                    <p>Lagu TikTok viral yang sangat adiktif dan manis untuk didengarkan saat sedang jatuh cinta.</p>
+                </div>
+            </div>
+            <div class="card">
+                <span class="badge">CHILL</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJewDxqIvrd6OyFV4Rdij2HYYbKQ5tCDsuNA&s" alt="Hello">
+                <div class="card-body">
+                    <h3>HELLO</h3>
+                    <p>Lagu penuh keceriaan untuk menyambut hari baru dengan senyum lebar.</p>
+                </div>
+            </div>
+            <div class="card">
+                <span class="badge">HEALING</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b2736cc5bc7791e1ee008675ee5b" alt="My Treasure">
+                <div class="card-body">
+                    <h3>MY TREASURE</h3>
+                    <p>Lagu penyemangat yang mengajak kita untuk tetap tersenyum di tengah kesulitan.</p>
+                </div>
+            </div>
+            <div class="card">
+                <span class="badge">WARM</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcysL_KWXWssLTUIdkgw5NvYuyk_FHsEtK2A&s" alt="My Treasure">
+                <div class="card-body">
+                    <h3>THANK YOU</h3>
+                    <p>lagu ini merupakan lagu ucapan terima kasih kepada sang mantan kekasih yang telah memberikan kenangan yang indah dan berharap agar sang mantan bisa bertemu dengan orang yang lebih baik.</p>
+                </div>
+            </div>
+            <div class="card">
+                <span class="badge">FUN</span>
+                <img src="https://img.wattpad.com/cover/213835723-256-k288854.jpg" alt="My Treasure">
+                <div class="card-body">
+                    <h3>RUN</h3>
+                    <p>lagu ini tentang pengharapan, dukungan, persahabatan, cinta, dan melewati masa sulit bersama.</p>
+                </div>
+            </div>
+        </div> 
+    </div> 
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2025 Aura Azzahra | 251011700100 </p>
+    </footer>
+
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const hours = now.getHours();
+            
+            const timeString = now.toLocaleTimeString('id-ID', { 
+                hour: '2-digit', 
+                minute: '2-digit', 
+                second: '2-digit' 
+            });
+            document.getElementById('txt-time').innerText = timeString;
+            
+            let greet = "";
+            if (hours < 11) greet = "Good Morning, Teume! 💎";
+            else if (hours < 15) greet = "Good Afternoon, Teume! ✨";
+            else if (hours < 19) greet = "Good Evening, Teume! 🌙";
+            else greet = "Good Night, Teume! 😴";
+            
+            document.getElementById('txt-greeting').innerText = greet;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>

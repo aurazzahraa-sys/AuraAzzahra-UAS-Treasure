@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Jihoon</title>
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Segoe UI', sans-serif; 
+        }
+
+        body { 
+            background-color: #f0faff; 
+            color: #333; 
+        }
+
+        nav { 
+            background: skyblue; 
+            padding: 15px 10%; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+        }
+
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+
+        .container { 
+            max-width: 800px; 
+            margin: 30px auto; 
+            padding: 20px; 
+        }
+
+        .profile-card { 
+            background: white; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: 0 8px 25px rgba(135,206,235,0.3); 
+            text-align: center;
+            padding-bottom: 30px;
+        }
+
+        .header-bg { 
+            background: skyblue; 
+            height: 120px; 
+            margin-bottom: 80px; 
+        }
+
+        .profile-img { 
+            width: 160px; 
+            height: 160px; 
+            border-radius: 50%; 
+            border: 6px solid white; 
+            background: #eee;
+            margin: -160px auto 20px;
+            object-fit: cover;
+        }
+
+        h1 { 
+            color: #0077b6; 
+            margin-bottom: 5px; 
+        }
+
+        .tagline { 
+            color: skyblue; 
+            font-weight: bold; 
+            margin-bottom: 20px; 
+        }
+
+        .content { 
+            padding: 0 30px; 
+            text-align: left; 
+        }
+        
+        .info-box { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 15px; 
+            background: #f9feff; 
+            padding: 20px; 
+            border-radius: 15px;
+            border: 1px solid #e0f2f7;
+        }
+
+        .item b { 
+            color: skyblue; 
+            display: block; 
+            font-size: 0.8rem; 
+        }
+
+        h2 { 
+            font-size: 1.2rem; 
+            color: #0077b6; 
+            margin: 25px 0 15px; 
+            border-left: 4px solid skyblue; 
+            padding-left: 10px; 
+        }
+
+        ul { list-style: none; }
+        ul li { margin-bottom: 10px; padding-left: 20px; position: relative; }
+        ul li::before { content: "💎"; position: absolute; left: 0; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#">💎 TREASURE</a>
+    <a href="index.html">Kembali ke Home</a>
+</nav>
+
+<div class="container">
+    <div class="profile-card">
+        <div class="header-bg"></div>
+        <img src="https://i.pinimg.com/originals/5c/be/c1/5cbec16500b5acd5073231172a42b6da.jpg" alt="Jihoon" class="profile-img">
+        
+        <h1>Park Jihoon</h1>
+        <p class="tagline">• Lead Vocalist • Main Dancer</p>
+
+        <div class="content">
+            <div class="info-box">
+                <div class="item"><b>Nama Lengkap</b> Park Ji-hoon (박지훈)</div>
+                <div class="item"><b>Tanggal Lahir</b> 14 Maret 2000</div>
+                <div class="item"><b>Zodiak</b>  Pisces</div>
+                <div class="item"><b>MBTI</b> ENTJ</div>
+                <div class="item"><b>Tinggi</b> 178 cm</div>
+                <div class="item"><b>Gol. Darah</b> B</div>
+            </div>
+
+            <h2>Fakta Menarik</h2>
+            <ul>
+                <li>Muncul di acara survival Stray Kids (JYP vs YG) sebagai trainee. Dikenal sebagai salah satu member yang kuat secara fisik dan punya energi tinggi.</li>
+                <li>Memiliki bakat menyanyi yang diakui, pernah membawakan lagu Alicia Keys di acara radio.</li>
+                <li>Punya nama Inggris yaitu <b>Jun</b>.</li>
+                <li>Menempuh pendidikan di Hanlim Multi Art School.</li>
+            </ul>
+
+            <h2>Perjalanan Karier</h2>
+            <ul>
+                <li>Debut bersama TREASURE pada 7 Agustus 2020. </li>
+                <li>Bersama grup, telah merilis berbagai album seperti The First Step series dan lagu hits seperti "Boy".</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

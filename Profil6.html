@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Asahi</title>
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Segoe UI', sans-serif; 
+        }
+
+        body { 
+            background-color: #f0faff; 
+            color: #333; 
+        }
+
+        nav { 
+            background: skyblue; 
+            padding: 15px 10%; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+        }
+
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+
+        .container { 
+            max-width: 800px; 
+            margin: 30px auto; 
+            padding: 20px; 
+        }
+
+        .profile-card { 
+            background: white; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: 0 8px 25px rgba(135,206,235,0.3); 
+            text-align: center;
+            padding-bottom: 30px;
+        }
+
+        .header-bg { 
+            background: skyblue; 
+            height: 120px; 
+            margin-bottom: 80px; 
+        }
+
+        .profile-img { 
+            width: 160px; 
+            height: 160px; 
+            border-radius: 50%; 
+            border: 6px solid white; 
+            background: #eee;
+            margin: -160px auto 20px;
+            object-fit: cover;
+        }
+
+        h1 { 
+            color: #0077b6; 
+            margin-bottom: 5px; 
+        }
+
+        .tagline { 
+            color: skyblue; 
+            font-weight: bold; 
+            margin-bottom: 20px; 
+        }
+
+        .content { 
+            padding: 0 30px; 
+            text-align: left; 
+        }
+        
+        .info-box { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 15px; 
+            background: #f9feff; 
+            padding: 20px; 
+            border-radius: 15px;
+            border: 1px solid #e0f2f7;
+        }
+
+        .item b { 
+            color: skyblue; 
+            display: block; 
+            font-size: 0.8rem; 
+        }
+
+        h2 { 
+            font-size: 1.2rem; 
+            color: #0077b6; 
+            margin: 25px 0 15px; 
+            border-left: 4px solid skyblue; 
+            padding-left: 10px; 
+        }
+
+        ul { list-style: none; }
+        ul li { margin-bottom: 10px; padding-left: 20px; position: relative; }
+        ul li::before { content: "💎"; position: absolute; left: 0; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#">💎 TREASURE</a>
+    <a href="index.html">Kembali ke Home</a>
+</nav>
+
+<div class="container">
+    <div class="profile-card">
+        <div class="header-bg"></div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoCvFh9qrL1VJdkdslW6IWbGTGfU50AAS4iA&s" alt="Asahi" class="profile-img">
+        
+        <h1>Hamada Asahi</h1>
+        <p class="tagline"> Leader • Vocalist • Visual • </p>
+
+        <div class="content">
+            <div class="info-box">
+                <div class="item"><b>Nama Lengkap</b> Hamada Asahi (浜田朝光)</div>
+                <div class="item"><b>Tanggal Lahir</b> 20 Agustus 2001</div>
+                <div class="item"><b>Zodiak</b>Leo</div>
+                <div class="item"><b>MBTI</b> INFP</div>
+                <div class="item"><b>Tinggi</b> 173 cm</div>
+                <div class="item"><b>Gol. Darah</b> AB</div>
+            </div>
+
+            <h2>Fakta Menarik</h2>
+            <ul>
+                <li>Belajar menggubah lagu sejak SMP dan sangat berbakat dalam produksi musik. </li>
+                <li> Sering disebut "robot manusia" karena ekspresi wajahnya yang datar saat tidak sedang bernyanyi atau menari. </li>
+                <li>Punya nama Inggris yaitu <b>Arthur</b>.</li>
+                <li>Hobi: Mengarang lagu, fotografi dengan kamera film, sepak bola. </li>
+                <li>Sangat dekat dengan member Jaehyuk, menciptakan dinamika lucu antara si ekstrovert dan introvert.</li>
+            </ul>
+
+            <h2>Perjalanan Karier</h2>
+            <ul>
+                <li>Asahi menunjukkan minat besar pada musik sejak sekolah menengah pertama (SMP) dan mulai belajar membuat lagu serta bermain gitar secara otodidak, tanpa bimbingan profesional. </li>
+                <li>Setelah mengikuti audisi di cabang Jepang YG Entertainment, ia menjadi trainee dan menjalani masa pelatihan sekitar tiga tahun.</li>
+                <li>Bersama dengan Junkyu, Asahi mengambil alih posisi leader grup TREASURE dari Choi Hyun-suk dan Jihoon per 1 Januari 2025.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

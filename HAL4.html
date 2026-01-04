@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>TREASURE - Join Fandom</title>
+    <style>
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+        }
+        
+        body { 
+            background-color: #b6dff3; 
+            color: #333;
+            line-height: 1.6;
+        }
+
+        nav { 
+            background: rgba(135, 206, 235, 0.95); 
+            padding: 15px 8%; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo { 
+            font-size: 1.5rem; 
+            font-weight: bold; 
+            color: white; 
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav .menu a { 
+            color: white; 
+            text-decoration: none; 
+            font-weight: 500; 
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav .menu a:hover {
+            color: #004a99;
+        }
+
+        .banner { 
+            height: 90vh; 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://cdn.rri.co.id/berita/Pekanbaru/o/1733389534781-Untitled/l1e2lniylo8e0l2.png');
+            background-size: cover; 
+            background-position: center;
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            color: white; 
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .banner h1 { font-size: 3.5rem; margin-bottom: 10px; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+        .banner p { font-size: 1.2rem; margin-bottom: 30px; }
+
+        .clock-box { 
+            background: rgba(255,255,255,0.2); 
+            padding: 20px 40px; 
+            border-radius: 15px; 
+            backdrop-filter: blur(10px); 
+            border: 1px solid rgba(255,255,255,0.4); 
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+
+        .form-box { 
+            max-width: 500px; 
+            margin: 50px auto; 
+            background: white; 
+            padding: 30px; 
+            border-radius: 20px; 
+            box-shadow: 0 10px 30px rgba(135,206,235,0.4); 
+        }
+
+        .group { 
+            margin-bottom: 15px; 
+        }
+
+        label { 
+            display: block; 
+            font-weight: bold; 
+            margin-bottom: 5px; 
+            color: #0077b6; 
+        }
+
+        input, select, textarea { 
+            width: 100%; 
+            padding: 10px; 
+            border: 2px solid #eee; 
+            border-radius: 10px; 
+            outline: none; 
+        }
+
+        input:focus { 
+            border-color: skyblue; 
+        }
+
+        button { 
+            width: 100%; 
+            padding: 12px; 
+            background: skyblue; 
+            border: none; 
+            color: white; 
+            font-weight: bold; 
+            border-radius: 10px; 
+            cursor: pointer; 
+        }
+
+        button:hover { 
+            background: #00b4d8; 
+        }
+        footer { 
+            background: skyblue; 
+            color: white; 
+            text-align: center; 
+            padding: 40px 20px; 
+            margin-top: 50px; 
+        }
+        footer b { color: skyblue; }
+
+    </style>
+</head>
+<body style="background:#f0faff">
+
+    <!-- ===== NAVBAR ===== -->
+    <nav>
+        <a href="#" class="logo">💎 TREASURE</a>
+        <div class="menu">
+            <a href="HAL1.html">Home</a>
+            <a href="HAL2.html">About Treasure</a>
+            <a href="HAL3.html">Album Treasure</a>
+            <a href="HAL4.html">Join Teume</a>
+        </div>
+    </nav>
+
+    <!-- ===== BANNER / WELCOME ===== -->
+    <header class="banner">
+        <h1>Find Your Treasure!</h1>
+        <p>Official International Fan Page for TREASURE Makers</p>
+        <div class="clock-box">
+            <h3 id="txt-greeting">Loading...</h3>
+            <h2 id="txt-time">00:00:00</h2>
+        </div>
+    </header>
+
+    <!-- ===== CONTENT ===== -->
+    <div class="form-box">
+        <h2 style="text-align:center; margin-bottom:20px; color:#0077b6;">Join Teume Base</h2>
+        <form onsubmit="alert('Berhasil Daftar!'); return false;">
+            <div class="group"><label>Nama Lengkap</label><input type="text" name="Nama" size="25"
+                    placeholder="Masukan Nama Anda" required></div>
+            <div class="group">
+                    <label>Tanggal Lahir</label>
+                    <input type="date" required>
+            </div>
+            <div class="group"><label>Alamat Email</label><input type="text" name="email" size="25"
+                    placeholder="Masukan Alamat Email Anda" required></div>
+            <div class="group"><label>Bias Utama</label>
+               <select name="Bias Kalian">
+                    <option>--Pilih Bias--</option>
+                    <option>Choi Hyunsuk</option>
+                    <option>Park Jihoon</option>
+                    <option>Kanemoto Yoshinori</option>
+                    <option>Kim Junkyu</option>
+                    <option>Yoon Jaehyuk</option>
+                    <option>Hamada Asahi</option>
+                    <option>Kim Doyoung</option>
+                    <option>Watanabe Haruto</option>
+                    <option>Park Jeongwoo</option>
+                    <option>So Junhwan</option>
+                </select>
+            </div>
+            <div class="group"><label>Pesan untuk Treasure</label><textarea rows="4"></textarea></div>
+            <button type="submit">DAFTAR SEKARANG</button>
+        </form>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2025 Aura Azzahra | 251011700100 </p>
+    </footer>
+
+     <script>
+        function updateClock() {
+            const now = new Date();
+            const hours = now.getHours();
+            
+            const timeString = now.toLocaleTimeString('id-ID', { 
+                hour: '2-digit', 
+                minute: '2-digit', 
+                second: '2-digit' 
+            });
+            document.getElementById('txt-time').innerText = timeString;
+            
+            let greet = "";
+            if (hours < 11) greet = "Good Morning, Teume! 💎";
+            else if (hours < 15) greet = "Good Afternoon, Teume! ✨";
+            else if (hours < 19) greet = "Good Evening, Teume! 🌙";
+            else greet = "Good Night, Teume! 😴";
+            
+            document.getElementById('txt-greeting').innerText = greet;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>
